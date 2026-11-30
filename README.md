@@ -4,7 +4,7 @@ L'appli de musique et de muscu pour iPhone, avec son appli compagnon sur PC.
 
 - 🎵 **Musique** : tu cherches un son, tu le télécharges et tu l'écoutes hors ligne, même sans réseau à la salle. Tu peux faire des playlists et importer une playlist YouTube entière. Il y a aussi les paroles synchronisées et un minuteur de mise en veille.
 - 💻 **Lien avec le PC** : le PC et l'iPhone se retrouvent tout seuls sur le même Wi-Fi. Tu peux piloter la lecture de l'un depuis l'autre, et ce que tu télécharges d'un côté arrive de l'autre.
-- 💪 **Muscu** : séances, bibliothèque d'exercices avec schémas, carte des muscles travaillés, coach.
+- 💪 **Muscu** : programme de 3 séances aux jours que tu choisis, bibliothèque d'exercices avec schémas, carte des muscles travaillés, coach.
 - 🥗 **Nutrition** : suivi de ce que tu manges, avec un scan du code-barres des aliments.
 
 > ⚠️ L'appli n'est pas sur l'App Store. Sur iPhone, on l'installe depuis le PC avec un logiciel gratuit qui s'appelle **Sideloadly**. Suis le guide étape par étape : ça prend environ 15 minutes la première fois.
@@ -90,6 +90,8 @@ Si tu ouvres l'appli maintenant, iOS va la bloquer. Il faut deux réglages :
 1. Ouvre **Mactoine's App** 🎉
 2. Si elle demande l'accès au **Réseau local**, appuie sur **Autoriser**. C'est ce qui lui permet de trouver l'appli PC sur ton Wi-Fi.
 3. Elle peut aussi demander l'accès à la **Caméra**. Ça ne sert qu'au scan des codes-barres dans Nutrition.
+4. **Remplis ton profil** : au premier lancement, un formulaire te demande ton prénom, ton sexe, ton âge, ta taille, ton poids, ton objectif (prendre du muscle, garder ton poids ou perdre du gras) et ton niveau d'activité. Il te demande aussi **quel jour et à quelle heure** tu fais chaque séance (A, B et C). Appuie ensuite sur **C'est parti**. Tes objectifs de calories et de protéines sont calculés tout seuls.
+   - Tu pourras tout changer plus tard dans **Réglages → Mon profil**.
 
 ---
 
